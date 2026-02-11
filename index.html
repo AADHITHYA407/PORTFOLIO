@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aadhithya | Portfolio</title>
+
+<link rel="shortcut icon" href="https://i.pinimg.com/originals/e3/4c/2b/e34c2b6aa845b321404416fa6fecefc6.jpg" type="image/x-icon">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#3c67dd,#7B7F85);
+}
+
+header h1{
+    font-size:50px;
+    animation:fadeDown 1.5s ease;
+}
+
+header p{
+    margin-top:15px;
+    font-size:18px;
+    animation:fadeUp 1.5s ease;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 25px;
+    background:#fff;
+    color:#111;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#111;
+    color:#fff;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    background:#120a2e;
+    padding:15px 0;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:#fff;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#9333ea;
+}
+
+section{
+    padding:100px 10%;
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+h2{
+    font-size:32px;
+    margin-bottom:20px;
+    color:#9333ea;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 20px rgba(147,51,234,0.3);
+}
+
+ul{
+    margin-left:20px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+}
+
+@keyframes fadeDown{
+    from{opacity:0;transform:translateY(-40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+    header h1{font-size:32px;}
+    section{padding:80px 5%;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>AADHITHYA K</h1>
+    <p>Electronics & Communication Engineering Student</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I’m an ECE student passionate about technology, embedded systems, and software development.
+             I enjoy building practical projects that solve real-world problems and continuously expanding my technical knowledge.
+             My goal is to grow as an engineer while contributing to impactful innovations..
+        </p>
+    </div>
+</section>
+
+<section
+id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card">
+        <ul>
+            <li>Programming: C, Python, Java, HTML, CSS</li>
+            <li>Core: Digital Electronics, Signals & Systems</li>
+            <li>Tools: Visual studio code, Android Studio,  GitHub, Proteus</li>
+        </ul>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Face Recognition Attendance System</h3>
+        <ul>
+            <li>Developed using Android Studio</li>
+            <li>Integrated face detection & GPS verification</li>
+            <li>Admin & Student Dashboard</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>FM Stereo Multiplexer</h3>
+        <ul>
+            <li>Analyzed L+R and L-R transmission</li>
+            <li>Studied frequency spectrum</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>NMOS Drain Current Calculator</h3>
+        <ul>
+            <li>Python-based MOSFET current calculator</li>
+            <li>Implemented saturation & linear equations</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: aadhikannan27@gmail.com</p>
+        <p>Phone: 9384464856</p>
+        <p>LinkedIn: linkedin.com/in/AADHITHYA</p>
+        <p>GitHub: github.com/AADHITHYA407</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 AADHITHYA | Portfolio
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const rect = sec.getBoundingClientRect();
+        if(rect.top < window.innerHeight - 100){
+            sec.classList.add("show");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
